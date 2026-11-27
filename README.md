@@ -1,20 +1,22 @@
 # The Presentation Room — recipes
 
-Reusable prompts for my actual interactive HTML presentations. The original frames, styles, diagrams, transitions, choreography and controls are preserved. Identifying names, logos and screenshots have been replaced with neutral demonstration branding.
+Complete, reusable prompts for three interactive HTML presentations. The original frames, visual themes, typography, diagrams, choreography and controls are preserved, with entirely fictional stories about cricket, filmmaking and a neighbourhood cinema club.
 
-| Presentation | Complete prompt | Original format |
+| Presentation | Complete prompt | Format |
 | --- | --- | --- |
-| Orbit Story | [orbit-story.md](orbit-story.md) | 20 particle-story beats, three acts, live conversation and evidence walkthrough |
-| Orbit Narrative | [orbit-narrative.md](orbit-narrative.md) | 13 cinematic slides with layered knowledge graphs, substeps and product reveal |
-| Notefly Product Journey | [notefly-product-journey.md](notefly-product-journey.md) | Six writing-driven document sections with product frames and presenter controls |
+| The Chase | [the-chase.md](the-chase.md) | 20 particle-story beats, a dressing-room conversation and a cricket decision |
+| Behind the Frame | [behind-the-frame.md](behind-the-frame.md) | 13 cinematic frames, a living film notebook and a short film within the presentation |
+| The Weekend Premiere | [the-weekend-premiere.md](the-weekend-premiere.md) | Six live-writing pages, cinema-club mockups and presenter controls |
 
 ## Reuse a presentation
 
-1. Open the matching Markdown file and copy it into your preferred LLM.
-2. Each prompt includes the full adapted HTML template, not just a visual description. Ask the LLM to replace your content and branding while preserving the original frames and animation code.
-3. Save the generated output with the matching `.html` name and open it in a browser.
-4. Verify all scenes and substeps, keyboard controls, resizing, and the theme or Auto/Step modes included in that presentation.
+1. Copy the matching Markdown file into your preferred LLM.
+2. It includes the full HTML template and instructions for preserving its theme. Supply your own subject or reproduce the included fictional demonstration.
+3. Ask the LLM to rewrite all copy consistently, including generated labels, mock screens, graph records, tooltips and presenter notes, within the existing frames.
+4. Save the result with the matching `.html` name and verify every section, substep, control, resize behaviour and relevant theme or writing mode.
 
-The gallery lives at `/my-ideas` in my portfolio. Gallery titles, HTML files and Markdown files have matching names. Names, example incidents, product statements and figures are demonstration placeholders; they are not claims about a real company. The template omits internal source references and replaces identifying assets. The document prompt uses a web-font reference for Inter instead of copying its large embedded font binary; the actual presentation retains its font.
+The gallery lives at `/my-ideas` in [my portfolio](https://github.com/shashilsravan/my-portfolio). Each gallery entry, HTML presentation and Markdown recipe uses the same title and slug. The local prompt downloads are identical to these files.
 
-These source-backed recipes replace the initial unrelated demonstration stories. MIT licensed — adapt the content while keeping the craft.
+Every team, film, venue, event, membership and figure is an illustrative example. The recipes contain neutral assets and no real work scenarios. Where the preview embeds a large Inter font binary, the recipe uses the same Inter family through a web-font reference to keep it practical to paste into an LLM.
+
+MIT licensed — bring your own story and keep the craft.

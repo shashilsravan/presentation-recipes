@@ -1,24 +1,30 @@
-# Orbit Story
+# The Chase
 
-> Complete source-backed presentation prompt. Matching file names: `orbit-story.md` and `orbit-story.html`.
+> Reusable prompt for `the-chase.html`. The gallery title and this recipe refer to the same complete presentation.
 
-## Assignment
+## Your assignment
 
-Use the exact HTML template below as the starting point. Return one complete runnable HTML file. This is a preservation/adaptation task, not a request to redesign or invent a different presentation. Keep the main frames, diagrams, layout, typography, animation engine, transitions, navigation, choreography and section order unchanged.
+Return one complete, runnable HTML presentation based on the exact template below. Reproduce the included demonstration unless I supply replacement content. If I give you a different subject, rewrite every piece of content for that subject while preserving this presentation’s visual theme, frames and animation logic.
 
-Keep the complete 20-beat particle story. The 1600×900 stage, the 1,500ms morphing engine, every particle formation, every LAB overlay, the three act labels, the right-side conversation, model context, dependency DAG, typed-fact blackboard, gateway gates/stamps, request diff, response leak, runtime findings, sandbox evidence, provenance, memory, failure scenarios, cost curves and ascent must stay in the same positions and order. Keep the seeded particle mapping, text-point sampling, camera transforms, existing keyboard/click navigation, hash counter and light/dark toggle exactly as implemented. Do not replace this with a cricket story or a generic particle cover. It remains an API-intelligence walkthrough with fictional branding.
+## Story and visual direction
 
-## Adaptation rules
+Tell a completely fictional cricket story about Orchard Cricket Club preparing for a cup-final chase. The captain asks whether to sweep a spinner. The answer unfolds through the batting coach, pitch reader, video analyst, field placements, recent deliveries and a two-bowler net drill. The team weighs the evidence, agrees a scoring zone and leaves the final choice to the batter. Crease / Chase is fictional demonstration branding.
 
-1. If no replacement subject is supplied, reproduce the included demonstration exactly. The template is the authority; do not approximate it from the prose.
-2. If the user provides new names or branding, replace visible names and matching strings consistently, including canvas-rendered text, generated markup, accessibility labels, storage keys and presenter notes. Keep text lengths close enough to fit the same frames.
-3. Keep the exact palette, CSS dimensions, fonts, stage proportions, particle counts/seeds, timing values, camera transforms and interaction handlers. Do not add a new framework, dependency, shell, slide order, autoplay mode or visual theme.
-4. Replace logos or screenshots only inside their existing elements. Preserve image dimensions/aspect ratio and the surrounding frame. Use original neutral artwork; never embed employer or customer assets.
-5. All branding and named scenarios here are fictional demonstration placeholders. Do not restore original employer, customer, repository, source-document or internal endpoint identifiers. Treat numerical examples and release statements as illustrative, not real product claims.
-6. The document's normal font stack is required. The web template below references the same Inter family instead of embedding a large font binary. Otherwise the source includes its complete HTML, CSS, JavaScript and neutral assets.
-7. Return the whole file, with no omitted functions, ellipses or placeholders. Test every section and substep, previous/next, relevant keyboard shortcuts, resize handling, theme or writing modes where present, and presenter features. A cover-only mockup is not acceptable.
+Preserve all 20 beats and their original order: the particle opening; the dressing-room conversation; the perspective roster; the spinning field; the huddle choices; the layered notebook; the field plan; the observers and shared board; the batter’s headspace; the seven-step sweep sequence; three scouting findings; the practice drill; the cue-to-clip chain; the captain’s call; the season notebook; the four what-if scenarios; the practice curves; and the final ascent. The formations and diagrams retain the original geometry even though all labels now tell the cricket story.
 
-## Exact presentation template
+Visual authority: a fixed 1600 × 900 stage, Instrument Serif / Inter / JetBrains Mono, dark ink-blue palette with the original warm light mode, seeded particle formations, 1,500 ms morphs, layered overlays and the live chat at the right. Preserve camera transforms, particle seeds/counts, text sampling, timing, hash navigation, keyboard controls and the light/dark toggle. Do not add sports photography, a scoreboard layout or a different animation engine.
+
+## Adaptation requirements
+
+1. Use the supplied HTML as the starting point. Keep its frame structure, CSS, stage dimensions, coordinates, fonts, palette, diagrams, animation code, transitions, ordering and interaction model. Change text and branding within the existing elements.
+2. Rewrite the entire subject consistently: titles, captions, chat messages, diagram labels, graph records, query examples, answers, mock screens, tooltips, accessibility labels, data attributes that display text, generated JavaScript strings, beat descriptions and presenter notes. Never leave examples from the previous subject behind.
+3. Match the original text lengths and line breaks closely so every frame keeps its composition. Preserve functional identifiers, selectors, element IDs and controls. If a visible graph type is renamed, rename its matching data keys and comparisons consistently without changing the graph behaviour.
+4. Keep the existing neutral logo and image positions, dimensions and geometry. Any replacement assets must be original, fictional or supplied for this use. Do not introduce real employer names, customer records, internal services, proprietary screenshots or work scenarios.
+5. Keep all sections and substeps fully implemented. Include every function, dataset, canvas routine and handler. Return the whole file with no omitted code or placeholders.
+6. Verify every section, internal step, previous/next action, keyboard shortcut, resize behaviour, relevant theme/writing modes and presenter feature. Check text fit and the browser console after adaptation.
+7. The template uses the same font families as the preview. A large embedded Inter font, where present in the preview, is replaced here with an Inter web-font reference so this recipe can be copied into an LLM.
+
+## Complete HTML template
 
 ```html
 <!doctype html>
@@ -27,7 +33,7 @@ Keep the complete 20-beat particle story. The 1600×900 stage, the 1,500ms morph
 <meta charset="utf-8">
 <meta name="description" content="A presentation with fictional demonstration branding and sample scenarios.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Orbit Story</title>
+<title>The Chase</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -180,17 +186,17 @@ svg.ov .am{stroke:var(--amber);stroke-dasharray:4 5}
 <div class="prog" id="prog"></div>
 <div id="wrap"><div id="stage">
   <div id="world"><canvas id="cv"></canvas><div id="layers"></div></div>
-  <div class="brand"><b>Lumaio Orbit</b><div class="acts" id="acts"><span>I · The message</span><span>II · Inside Orbit</span><span>III · Why it holds</span></div></div>
+  <div class="brand"><b>Crease Chase</b><div class="acts" id="acts"><span>I · The dressing room</span><span>II · Reading the field</span><span>III · Holding our nerve</span></div></div>
   <div class="tools"><button id="theme" aria-label="Toggle light and dark">light / dark</button></div>
-  <div class="title" id="title"><p>One message. Ten modules. One verified answer.</p><small>→ to begin</small></div>
+  <div class="title" id="title"><p>One chase. Ten perspectives. One brave decision.</p><small>→ to begin</small></div>
   <aside id="chat" class="hide">
-    <header><b>#open-banking-platform</b><span>thread</span></header>
+    <header><b>#matchday-dressing-room</b><span>thread</span></header>
     <div id="thread">
-      <div class="msg hide" id="mU"><div class="av">OB</div><div><div class="who">Open Banking Platform Team<span>Tue 10:02</span></div><div class="body" id="mUt"></div></div></div>
-      <div class="msg hide" id="mS"><div class="av at">a</div><div><div class="who">Orbit<span id="mSs"></span></div><div class="st"><span id="mSv"></span><b id="clock">00:00.0</b></div><div class="trace" id="trace"></div></div></div>
-      <div class="msg hide" id="mR"><div class="av at">a</div><div><div class="who">Orbit<span>Tue 10:04</span></div><div class="body" id="mRt"></div></div></div>
-      <div class="msg hide" id="mW1"><div class="av">OB</div><div><div class="who">Open Banking Platform Team<span>what if</span></div><div class="body" id="mW1t"></div></div></div>
-      <div class="msg hide" id="mW2"><div class="av at">a</div><div><div class="who">Orbit</div><div class="body" id="mW2t"></div></div></div>
+      <div class="msg hide" id="mU"><div class="av">OC</div><div><div class="who">Orchard Cricket Club<span>Tue 10:02</span></div><div class="body" id="mUt"></div></div></div>
+      <div class="msg hide" id="mS"><div class="av at">c</div><div><div class="who">Chase<span id="mSs"></span></div><div class="st"><span id="mSv"></span><b id="clock">00:00.0</b></div><div class="trace" id="trace"></div></div></div>
+      <div class="msg hide" id="mR"><div class="av at">c</div><div><div class="who">Chase<span>Tue 10:04</span></div><div class="body" id="mRt"></div></div></div>
+      <div class="msg hide" id="mW1"><div class="av">OC</div><div><div class="who">Orchard Cricket Club<span>what if</span></div><div class="body" id="mW1t"></div></div></div>
+      <div class="msg hide" id="mW2"><div class="av at">c</div><div><div class="who">Chase</div><div class="body" id="mW2t"></div></div></div>
     </div>
   </aside>
   <div class="cap" id="cap"><small id="capk"></small><p id="capl"></p></div>
@@ -214,8 +220,8 @@ perm.forEach(function(p,k){PI_[p]=k});
 var TH={};
 function hex(h){h=(h||'').trim();if(h[0]!=='#')return[128,128,128];if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];return[parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)]}
 function readTheme(){var s=getComputedStyle(document.documentElement);TH.ink=hex(s.getPropertyValue('--dot-ink'));TH.muted=hex(s.getPropertyValue('--dot-muted'));['accent','red','green','amber','bg'].forEach(function(k){TH[k]=hex(s.getPropertyValue('--'+k))});TH.light=document.documentElement.getAttribute('data-theme')==='light'}
-function applyTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('orbit-theme',t)}catch(e){}readTheme()}
-var saved=null;try{saved=localStorage.getItem('orbit-theme')}catch(e){}
+function applyTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem("chase-theme",t)}catch(e){}readTheme()}
+var saved=null;try{saved=localStorage.getItem("chase-theme")}catch(e){}
 applyTheme(saved||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
 $('#theme').onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';if(document.startViewTransition)document.startViewTransition(function(){applyTheme(n)});else applyTheme(n)};
 
@@ -237,7 +243,7 @@ function textPts(key,lines,font,cxp,cyp,lh){TXT[key]={lines:lines,font:font,cx:c
 function shp(key,i){var s=SH[key];return s&&s.length?s[Math.floor(PI_[i]*s.length/N)]:null}
 
 /* ---------- data (live workspace 6 Nov 2026 + knowledge graph) ---------- */
-var MSG='can we move all our open-banking partners to v6 this Friday?';
+var MSG="should we play the sweep against their spinner tonight?";
 var GN=[[400,360],[700,320],[600,575],[880,530]],GR=rng(42);
 while(GN.length<58){var x=110+GR()*900,y=170+GR()*560,ok=true;for(var q=0;q<GN.length;q++)if(Math.hypot(GN[q][0]-x,GN[q][1]-y)<70){ok=false;break}if(ok)GN.push([x,y])}
 var GE=[];GN.forEach(function(a,ia){var ds=GN.map(function(b,ib){return[Math.hypot(a[0]-b[0],a[1]-b[1]),ib]}).sort(function(p,q){return p[0]-q[0]});for(var k=1;k<=(ia<4?5:2);k++)GE.push([ia,ds[k][1]])});
@@ -246,13 +252,13 @@ var PV={S:[[180,270],[180,380],[180,490],[180,600],[180,700]],F:[[420,250],[420,
 var PE=[['S0','F0'],['S0','F1'],['S1','F2'],['S2','F3'],['S2','F4'],['S3','F5'],['F0','C0'],['F1','C0'],['F2','C1'],['F3','C2'],['F4','C2'],['F5','C3'],['C0','X1'],['C1','X0'],['C2','X2'],['C3','X3']];
 function pvp(k){return PV[k[0]][+k.slice(1)]}
 var EDGES={gr:GE.map(function(e){return[GN[e[0]],GN[e[1]]]}),dag:DE.map(function(e){return[DN[e[0]],DN[e[1]]]}),pv:PE.map(function(e){return[pvp(e[0]),pvp(e[1])]})};
-var C7=[[150,295,'API Design','44','v6 operations'],[340,295,'API Linting','7','warnings · OB spec'],[530,295,'API Compliance','56%','v6 calls off-contract'],[720,295,'API Security','0','OB specs ever scanned'],[910,295,'Registry','22','partner apps on it'],[150,600,'API Transaction Logs','551,498','v6 calls stored'],[340,600,'API Tracing','/**','v6 catch-all route'],[530,600,'API Gateways','0 / 44','v6 ops on a route'],[720,600,'Consent Mgmt','consentId','new in v6 requests'],[910,600,'Context Graph','42 / 44','v6 ops carry PII']];
-var GWA=[[160,300],[160,445],[160,590]],GWAN=['API Design','API Compliance','API Security'],GWL=[392,508],GWG=[340,490,640,790],GWM=[240,298,356,414,472,530,588,646],GWN=['API Design','API Linting','API Compliance','API Security','Registry','API Tracing','Transaction Logs','API Sandbox'];
-var HBA=[[190,300],[190,445],[190,590],[940,300],[940,445],[940,590]],HBS=[[450,300],[450,445],[450,590],[680,300],[680,445],[680,590]],HBW=[0,.7,1.4,2.1,2.8,4.7],HBN=['API Design','Registry','API Compliance','API Security','API Tracing','API Sandbox'];
-var HBF=[['F1','SpecDiff','5 fields renamed'],['F2','Consumers','22 partner apps'],['F3','ContractResult','56% off-contract'],['F4','ScanCoverage','0 OB specs scanned'],['F5','Route','/** catch-all route'],['F6','Probe','BOLA probe · F2 + F4']];
+var C7=[[150,295,"Batting Coach",'44',"balls faced"],[340,295,"Pitch Reader",'7',"turning deliveries"],[530,295,"Form Analyst",'56%',"short balls in the sample"],[720,295,"Fitness Coach",'0',"net sessions completed"],[910,295,"Video Analyst",'22',"clips under review"],[150,600,"Ball Archive",'551,498',"deliveries in the archive"],[340,600,"Shot Tracker","gap","scoring zone map"],[530,600,"Field Placements",'0 / 44',"shots past the infield"],[720,600,"Team Selection","shotChoice","selected for the chase"],[910,600,"Matchday Board",'42 / 44',"balls with visible drift"]];
+var GWA=[[160,300],[160,445],[160,590]],GWAN=["Batting Coach","Form Analyst","Fitness Coach"],GWL=[392,508],GWG=[340,490,640,790],GWM=[240,298,356,414,472,530,588,646],GWN=["Batting Coach","Pitch Reader","Form Analyst","Fitness Coach","Video Analyst","Shot Tracker","Ball Archive","Practice Nets"];
+var HBA=[[190,300],[190,445],[190,590],[940,300],[940,445],[940,590]],HBS=[[450,300],[450,445],[450,590],[680,300],[680,445],[680,590]],HBW=[0,.7,1.4,2.1,2.8,4.7],HBN=["Batting Coach","Video Analyst","Form Analyst","Fitness Coach","Shot Tracker","Practice Nets"];
+var HBF=[['F1',"ShotChoice","5 shot options compared"],['F2',"BallClips","22 match clips"],['F3',"LengthReport","56% pitched short"],['F4',"NetPractice","0 sweep drills completed"],['F5',"ShotPath","deep square-leg gap"],['F6',"NetTrial","sweep drill · F2 + F4"]];
 function rectPt(cx,cy,w,h,k,n){var per=2*(w+h),d=k/n*per;if(d<w)return[cx-w/2+d,cy-h/2];d-=w;if(d<h)return[cx+w/2,cy-h/2+d];d-=h;if(d<w)return[cx+w/2-d,cy+h/2];d-=w;return[cx-w/2,cy+h/2-d]}
 var GX=[370,505,640,770],GWLP=24,REQX=[[0,150],[1.4,150],[2.4,370],[4.6,370],[5.4,505],[7.4,505],[8,572],[11,572],[11.5,640],[13,640],[14,985]],RESX=[[15,985],[15.2,985],[16,770],[17.4,770],[18.4,210]],ROGX=[[8.3,150],[9.3,478]];
-var GWSC=[[0,''],[2.4,'Gate 1 asks who is calling. <i>It runs as your team, never as admin.</i>'],[5.4,'Gate 2 checks what it may do. <i>Reads pass on their own.</i>'],[8,'Then the agent tries a DELETE. <i>Refused before it reaches anything.</i>'],[11,'Gate 3 stamps the run id. <i>Every number can be traced back.</i>'],[13,'The module answers. <i>200 OK, 7,430 operations.</i>'],[15,'Gate 4 works on the way back. <i>The token is masked before any model sees it.</i>'],[18.4,'The agent gets one typed fact, <i>with the receipt attached.</i>']],gwLast=0;
+var GWSC=[[0,''],[2.4,"First, settle the stance. <i>Make room without showing the bowler.</i>"],[5.4,"Next, watch the wrist. <i>Read the turn before choosing the shot.</i>"],[8,"A tempting slog appears. <i>We leave it alone: the fielder is waiting.</i>"],[11,"Now, pick a scoring zone. <i>The gap matters more than the power.</i>"],[13,"The bowler releases. <i>A short length gives us a little room.</i>"],[15,"Keep the head still. <i>Let balance carry the bat through the ball.</i>"],[18.4,"The shot reaches the rope, <i>and the whole ground finds its voice.</i>"]],gwLast=0;
 function kf(K,T){if(T<=K[0][0])return K[0][1];for(var q=1;q<K.length;q++)if(T<K[q][0]){var a=K[q-1],b=K[q];return a[1]+(b[1]-a[1])*ease((T-a[0])/(b[0]-a[0]))}return K[K.length-1][1]}
 function pkt(x,y,j,cols,sp){var rows=Math.ceil(60/cols);return[x+((j%cols)-(cols-1)/2)*sp,y+(Math.floor(j/cols)-1.5)*sp]}
 function gwT(){return(performance.now()-bStart)/1000-1.4}
@@ -267,12 +273,12 @@ var TICK={
     on('gwx','on',ph>=9.4&&ph<13);on('gwxs','on',ph>=9.6);on('gwok','on',ph>=14.1&&ph<15.6);on('gwf','on',ph>=19&&ph<23.2)},
   hub:function(T){HBW.forEach(function(w,k){var c=document.getElementById('hbc'+k);if(c)c.classList.toggle('on',T>=w+.7)});var b=document.getElementById('hbb');if(b)b.classList.toggle('on',T>=3.5)}
 };
-var HUB=['API Design','API Linting','API Compliance','API Security','Registry','API Sandbox'];
-var DIFF=[['Amount','amount','m'],['CreditorAccount','creditorAccountId','m'],['DebtorAccount','debtorAccountId','m'],['ConsentId','consentId','m'],['Currency','currency','m'],['EndToEndIdentification','','x'],['Charges','','x'],['','effectiveDate','n']];
-var LEAK=['application','attributes','capability','channel','consentId','creditorAccountId','debtorAccountId','domain','downstream','invoked','messageTemplate','operationId','path','permissions','processedAt','recipientReference','resourceId','resourceType','systemOfRecord'],LEAKR=['downstream','invoked','operationId','path','systemOfRecord'];
+var HUB=["Batting Coach","Pitch Reader","Form Analyst","Fitness Coach","Video Analyst","Practice Nets"];
+var DIFF=[["Runs","runs",'m'],["BatterName","batterName",'m'],["BowlerName","bowlerName",'m'],["ShotChoice","shotChoice",'m'],["FieldSide","fieldSide",'m'],["LastBallResult",'','x'],["CrowdNoise",'','x'],['',"nextOver",'n']];
+var LEAK=["match","conditions","shot","end","shotChoice","batterName","bowlerName","ground","deepFielder","bowlingArm","fieldSketch","ballNumber","scoringArc","fielderPosition","overNumber","nonStriker","batterNumber","bowlingStyle","scorebook"],LEAKR=["deepFielder","bowlingArm","ballNumber","scoringArc","scorebook"];
 var LEAKP=LEAK.map(function(f,k){return sun(500,440,k*1.0,62)});
-var PACK=[['system prompt · rules','≈ 2k · cached across runs',9,'muted'],['playbook · release readiness','≈ 1k',4,'ink'],['tool schemas · granted only','≈ 1.5k',5,'ink'],['typed facts · top-k by relevance','≈ 6k',18,'accent'],['thread summary','≈ 1.5k',5,'ink'],['the question','≈ 40',2,'accent']];
-var AGP=[['Gr',1,1],['Dc',1,10],['Sc',2,1],['Cp',2,2],['Ln',2,3],['Sw',2,4],['Dr',2,5],['Pt',2,8],['Ac',2,9],['Te',2,10],['Tf',3,1],['Tr',3,2],['Gw',3,3],['Cf',3,4],['Da',3,5],['Re',3,6],['Pf',3,7],['Rv',3,8],['Rl',3,9]];
+var PACK=[["match brief · conditions","≈ 2k · notes from the season",9,'muted'],["shot book · spin options",'≈ 1k',4,'ink'],["field sketches · current over",'≈ 1.5k',5,'ink'],["ball clips · most recent first",'≈ 6k',18,'accent'],["dressing-room summary",'≈ 1.5k',5,'ink'],["the captain’s question",'≈ 40',2,'accent']];
+var AGP=[["Ca",1,1],["Bt",1,10],["Pr",2,1],["Fo",2,2],["Le",2,3],["Sp",2,4],["Ba",2,5],["Fi",2,8],["Bo",2,9],["Ne",2,10],["Vi",3,1],["Sh",3,2],["Sq",3,3],["Tu",3,4],["Sc",3,5],["St",3,6],["Pa",3,7],["Re",3,8],["Co",3,9]];
 function cellXY(r,c){return[118+(c-1)*94,262+(r-1)*94]}
 
 /* ---------- formations: (i,t) -> [x,y,r,color,alpha,shape] ---------- */
@@ -329,7 +335,7 @@ var F={
     var u=(p.a+t*.14)%1,y=225+u*230,x=130+p.b*880;return[x,y,1.6,'ink',Math.max(0,1-u*1.1),'c']},
   amb:function(i,t){var G=groups('am',[1,1,1,1,1,1]),C=[[300,330],[565,300],[830,330],[300,580],[565,610],[830,580]],c=C[G.g[i]],s=sun(c[0],c[1],G.j[i],4.2);return[s[0],s[1],1.8,G.g[i]===1?'accent':'ink',.9,'c']},
   inject:function(i,t){var G=groups('in',[86,14]),g=G.g[i],p=P[i];if(g===0){var s=sun(420,445,G.j[i],4.6);return[s[0],s[1],1.8,'ink',.85,'c']}var q=sun(860,445,G.j[i],5.6);return[q[0]+Math.sin(t*3+p.a*9)*2,q[1]+Math.cos(t*3+p.b*9)*2,3.2,'red',1,'t']},
-  slow:function(i,t){var lit=['Gr','Sw','Sc','Pt','Te'],ws=AGP.map(function(a){return a[0]==='Cp'?10:lit.indexOf(a[0])>=0?10:1.4}),G=groups('sl',ws),a=AGP[G.g[i]],c=cellXY(a[1],a[2]),off=a[0]==='Cp',on=lit.indexOf(a[0])>=0,s=sun(c[0],c[1],G.j[i],2.5);
+  slow:function(i,t){var lit=["Ca","Sp","Pr","Fi","Ne"],ws=AGP.map(function(a){return a[0]==="Fo"?10:lit.indexOf(a[0])>=0?10:1.4}),G=groups('sl',ws),a=AGP[G.g[i]],c=cellXY(a[1],a[2]),off=a[0]==="Fo",on=lit.indexOf(a[0])>=0,s=sun(c[0],c[1],G.j[i],2.5);
     return[s[0],s[1],on||off?1.9:1.4,off?'red':on?'accent':'muted',off?.45:1,'c']},
   rails:function(i,t){var G=groups('rl',[1,1,1]),g=G.g[i],p=P[i],x=130+((p.a+t*.06)%1)*880;return[x,320+g*125,1.9,'ink',.9,'c']},
   nums:function(i,t){var G=groups('nm',[26,26,11,13,14,4,4,1.5]),g=G.g[i],j=G.j[i];
@@ -347,105 +353,105 @@ var F={
 function L(x,y,h,c){return '<div class="lb '+(c||'')+'" style="left:'+x+'px;top:'+y+'px">'+h+'</div>'}
 var LAB={
   isl:function(){return C7.map(function(d){return L(d[0],d[1]-74,'<div class="mono up" style="font-size:11px">'+d[2]+'</div>')+L(d[0],d[1]+74,'<div class="num s">'+d[3]+'</div><div class="txt">'+d[4]+'</div>')}).join('')},
-  graph:function(){return L(400,312,'<div class="tag"><div class="mono up acc">open-banking</div><div class="txt">Open Banking Access Services API</div></div>')+L(700,272,'<div class="tag"><div class="mono up acc">v6</div><div class="txt">44 operations · OAuth 2</div></div>')+L(600,628,'<div class="tag"><div class="mono up acc">partners</div><div class="txt">22 apps · exposure: Partner</div></div>')+L(880,585,'<div class="tag"><div class="mono up acc">Friday</div><div class="txt">change window</div></div>')+L(1030,715,'<span class="mono">Context Graph · 76,315 nodes · 105,833 edges</span>','r')},
-  strata:function(){var D=[['thread','this conversation · entities in focus','per thread · minutes'],['team memory','decisions · outcomes · false positives','ledger · months · reviewed'],['Context Graph','structure · owners · exposure','versioned snapshot · as of 31 Aug'],['live reads','module APIs through the gateway','per-tenant cache · TTL 5 min–1 h'],['run blackboard','this question’s typed facts','per run · event-sourced']],Y=[250,345,440,535,630];
-    return D.map(function(d,k){return L(150,Y[k]-34,'<span class="mono up '+(k===3||k===4?'acc':k===1?'grn':'')+'">'+d[0]+'</span> <span class="txt">· '+d[1]+'</span>','l')+L(1030,Y[k]-34,'<span class="mono">'+d[2]+'</span>','r')}).join('')+'<div class="leg" style="left:150px;top:690px"><span><i class="c"></i>raw data</span><span><i class="s"></i>typed fact</span><span><i class="r"></i>masked</span><span><i class="t"></i>untrusted</span></div>'},
-  dag:function(){var T=[['question','R2 · R3 · R4'],['spec diff','API Design · API Linting'],['who calls v5','Context Graph · Registry'],['runtime truth','API Compliance · API Tracing'],['security scan','API Security · API Sandbox'],['guidance','docs · OWASP'],['answer','write · verify']];
-    return DN.map(function(d,k){return L(d[0],d[1]-44,'<div class="tag"><div class="mono up '+(k&&k<4?'acc':k===4?'grn':'')+'">'+T[k][0]+'</div><div class="txt">'+T[k][1]+'</div></div>')}).join('')+L(565,715,'<span class="mono">plan saved before anything runs · budget 60 calls · 120 s</span>')},
-  hub:function(){var s='<div class="board" style="left:330px;top:228px;width:470px;height:432px"></div>'+L(345,244,'<span class="mono up acc">blackboard · run_01J9…</span>','l');
+  graph:function(){return L(400,312,"<div class=\"tag\"><div class=\"mono up acc\">orchard-cricket</div><div class=\"txt\">Orchard XI · Evening Cup Final</div></div>")+L(700,272,"<div class=\"tag\"><div class=\"mono up acc\">XI B</div><div class=\"txt\">44 deliveries · slow left-arm</div></div>")+L(600,628,"<div class=\"tag\"><div class=\"mono up acc\">match clips</div><div class=\"txt\">22 clips · camera: square leg</div></div>")+L(880,585,"<div class=\"tag\"><div class=\"mono up acc\">Tonight</div><div class=\"txt\">final session</div></div>")+L(1030,715,"<span class=\"mono\">Matchday Board · 76,315 balls · 105,833 observations</span>",'r')},
+  strata:function(){var D=[['thread',"this over · players in focus","between balls · seconds"],["season notebook","shot choices · outcomes · lessons","season · clips · reviewed"],["Matchday Board","players · fielders · scoring zones","field sketch · drawn at the toss"],["live observations","signals from the boundary team","updated after every change of ends"],["over-by-over board","this innings’ short observations","per over · scorer-reviewed"]],Y=[250,345,440,535,630];
+    return D.map(function(d,k){return L(150,Y[k]-34,'<span class="mono up '+(k===3||k===4?'acc':k===1?'grn':'')+'">'+d[0]+'</span> <span class="txt">· '+d[1]+'</span>','l')+L(1030,Y[k]-34,'<span class="mono">'+d[2]+'</span>','r')}).join('')+"<div class=\"leg\" style=\"left:150px;top:690px\"><span><i class=\"c\"></i>raw footage</span><span><i class=\"s\"></i>coach’s note</span><span><i class=\"r\"></i>unconfirmed</span><span><i class=\"t\"></i>distraction</span></div>"},
+  dag:function(){var T=[["match question",'R2 · R3 · R4'],["shot comparison","Batting Coach · Pitch Reader"],["who bowls over the wicket","Matchday Board · Video Analyst"],["recent spell","Form Analyst · Shot Tracker"],["fitness check","Fitness Coach · Practice Nets"],["captain’s brief","field notes · net sessions"],["shot call","agree · review"]];
+    return DN.map(function(d,k){return L(d[0],d[1]-44,'<div class="tag"><div class="mono up '+(k&&k<4?'acc':k===4?'grn':'')+'">'+T[k][0]+'</div><div class="txt">'+T[k][1]+'</div></div>')}).join('')+L(565,715,"<span class=\"mono\">field plan agreed before the over · 60 clips · 120 seconds</span>")},
+  hub:function(){var s='<div class="board" style="left:330px;top:228px;width:470px;height:432px"></div>'+L(345,244,"<span class=\"mono up acc\">match board · final_over…</span>",'l');
     HBF.forEach(function(f,k){var sl=HBS[k];s+='<div class="fcard" id="hbc'+k+'" style="left:'+(sl[0]-106)+'px;top:'+(sl[1]-46)+'px"><b>'+f[0]+' · '+f[1]+'</b><span>'+f[2]+'</span><i>by '+HBN[k]+'</i></div>'});
-    HBN.forEach(function(n,k){var a=HBA[k];s+=L(a[0],a[1]-32,'<span class="mono up" style="font-size:10.5px">'+n+'</span>')+L(a[0],a[1]+30,'<span class="mono" style="font-size:10.5px">'+(k===5?'reads F2 · F4':'writes '+HBF[k][1])+'</span>')});
-    s+='<div class="code hbb" id="hbb" style="left:330px;top:676px;width:640px;font-size:11.5px;line-height:1.6"><b>brief → API Sandbox</b> · probe v6 for BOLA · inputs <b>F2, F4</b> · budget 6 calls · tier verify<br>ids, not text · agents never read each other’s prose</div>';
+    HBN.forEach(function(n,k){var a=HBA[k];s+=L(a[0],a[1]-32,'<span class="mono up" style="font-size:10.5px">'+n+'</span>')+L(a[0],a[1]+30,'<span class="mono" style="font-size:10.5px">'+(k===5?"uses F2 · F4":"notes "+HBF[k][1])+'</span>')});
+    s+="<div class=\"code hbb\" id=\"hbb\" style=\"left:330px;top:676px;width:640px;font-size:11.5px;line-height:1.6\"><b>brief → Practice Nets</b> · rehearse the sweep against spin · inputs <b>F2, F4</b> · 6 balls · watch the balance<br>short cues, clear calls · everyone watches a different detail</div>";
     return s},
-  pack:function(){var r0=0;return PACK.map(function(s){var y=205+(r0+s[2]/2)*9.6-4;r0+=s[2];return L(640,y,'<span class="mono '+(s[3]==='accent'?'acc':'')+'">'+s[0]+'</span> <span class="txt">· '+s[1]+'</span>','l')}).join('')+L(495,184,'<span class="mono up">one model call</span>')+'<div style="position:absolute;left:374px;top:626px;width:244px;height:62px;border:1px dashed var(--faint);border-radius:8px"></div>'+L(496,657,'<span class="mono">headroom · left free</span>')+
-    '<div class="code" style="left:640px;top:640px">never in the window:<br><b>raw payloads · secrets · other agents’ transcripts</b></div>'+L(1030,715,'<span class="mono">sizes illustrative</span>','r')},
-  gateway:function(){var H=[['who is asking','runs as your team'],['is it allowed','reads only'],['stamp it','run id on the call'],['hide secrets','on the way back']],s='';
+  pack:function(){var r0=0;return PACK.map(function(s){var y=205+(r0+s[2]/2)*9.6-4;r0+=s[2];return L(640,y,'<span class="mono '+(s[3]==='accent'?'acc':'')+'">'+s[0]+'</span> <span class="txt">· '+s[1]+'</span>','l')}).join('')+L(495,184,"<span class=\"mono up\">one dressing-room huddle</span>")+'<div style="position:absolute;left:374px;top:626px;width:244px;height:62px;border:1px dashed var(--faint);border-radius:8px"></div>'+L(496,657,"<span class=\"mono\">headspace · kept clear</span>")+
+    "<div class=\"code\" style=\"left:640px;top:640px\">leave outside the rope:<br><b>crowd noise · old arguments · yesterday’s mistakes</b></div>"+L(1030,715,"<span class=\"mono\">practice example</span>",'r')},
+  gateway:function(){var H=[["set the stance","weight over the front knee"],["read the wrist","watch the seam"],["find the gap","square leg is inside"],["finish balanced","eyes over the ball"]],s='';
     GX.forEach(function(x,k){s+='<div class="gwh" id="gwh'+k+'" style="left:'+(x-70)+'px"><em>'+(k+1)+'</em><b>'+H[k][0]+'</b><span>'+H[k][1]+'</span></div>'});
-    s+='<div class="gwdv"></div>'+L(690,455,'<span class="mono up tag" style="font-size:10px;padding:2px 8px">Orbit gateway</span>')+L(310,388,'<span class="mono" style="font-size:10.5px">out →</span>','l')+L(310,524,'<span class="mono" style="font-size:10.5px">← back</span>','l');
-    s+=L(150,505,'<div class="mono up" style="font-size:10.5px">API Compliance agent</div><div class="txt" style="font-size:12px">one of six in this run</div>')+L(985,505,'<div class="mono up" style="font-size:10.5px">API Compliance</div><div class="txt" style="font-size:12px">module · PROD</div>');
-    s+='<div class="tk" id="gwt" style="top:208px"><small>request · step 07 of the plan</small><b>GET /compliance/reports/audit</b><i>asks: is v6 on contract?</i><span class="sp" id="gwts0">as · OB Platform Team</span><span class="sp" id="gwts1">read · allowed</span><span class="sp" id="gwts2">run_01J9… / 07</span></div>';
-    s+='<div class="gwpop" id="gwd" style="top:386px"><span class="mono amb" style="font-size:10.5px">DELETE …/rule-group/{id}</span></div>';
-    s+='<div class="tk bad" id="gwx" style="left:380px;top:566px"><small>another call · same agent</small><b>DELETE …/rule-group/{id}</b><i>tier: never without approval</i><span class="sp r" id="gwxs">refused · nothing sent</span></div>';
-    s+='<div class="gwpop" id="gwok" style="left:985px;top:402px"><span class="mono grn" style="font-size:11px">200 OK · 7,430 ops</span></div>';
-    s+='<div class="tk" id="gwr" style="top:556px"><small>response · 200 OK</small><b>contract results · 7,430 ops</b><span class="sp g" id="gwrs">authorization ●●●●● masked</span></div>';
-    s+='<div class="gwf" id="gwf"><b>F3 · ContractResult → blackboard</b><span>56% of v6 calls off-contract</span><i>receipt · OB Platform Team · read · run_01J9…/07</i></div>';
+    s+='<div class="gwdv"></div>'+L(690,455,"<span class=\"mono up tag\" style=\"font-size:10px;padding:2px 8px\">the sweep sequence</span>")+L(310,388,"<span class=\"mono\" style=\"font-size:10.5px\">set →</span>",'l')+L(310,524,"<span class=\"mono\" style=\"font-size:10.5px\">← reset</span>",'l');
+    s+=L(150,505,"<div class=\"mono up\" style=\"font-size:10.5px\">Batting Coach</div><div class=\"txt\" style=\"font-size:12px\">one of six boundary observers</div>")+L(985,505,"<div class=\"mono up\" style=\"font-size:10.5px\">Form Analyst</div><div class=\"txt\" style=\"font-size:12px\">innings · LIVE</div>");
+    s+="<div class=\"tk\" id=\"gwt\" style=\"top:208px\"><small>delivery · ball 07 of the drill</small><b>WATCH /spin/length/drift</b><i>asks: is the length short enough?</i><span class=\"sp\" id=\"gwts0\">for · Orchard Cricket Club</span><span class=\"sp\" id=\"gwts1\">sweep · available</span><span class=\"sp\" id=\"gwts2\">net_drill… / 07</span></div>";
+    s+="<div class=\"gwpop\" id=\"gwd\" style=\"top:386px\"><span class=\"mono amb\" style=\"font-size:10.5px\">AVOID …/straight-to-fielder</span></div>";
+    s+="<div class=\"tk bad\" id=\"gwx\" style=\"left:380px;top:566px\"><small>another option · same delivery</small><b>AVOID …/straight-to-fielder</b><i>risk: deep fielder in position</i><span class=\"sp r\" id=\"gwxs\">left alone · no wicket lost</span></div>";
+    s+="<div class=\"gwpop\" id=\"gwok\" style=\"left:985px;top:402px\"><span class=\"mono grn\" style=\"font-size:11px\">CLEAN CONTACT · 7,430 clips</span></div>";
+    s+="<div class=\"tk\" id=\"gwr\" style=\"top:556px\"><small>outcome · clean contact</small><b>sweep results · 7,430 clips</b><span class=\"sp g\" id=\"gwrs\">eyes ●●●●● level</span></div>";
+    s+="<div class=\"gwf\" id=\"gwf\"><b>F3 · LengthReport → match board</b><span>56% of the spell pitched short</span><i>review · Orchard Cricket Club · drill · final_over…/07</i></div>";
     return s},
   diff:function(){var s='<svg class="ov" width="1600" height="900">';DIFF.forEach(function(d,r){if(d[0]&&d[1])s+='<path class="am" d="M'+(150+(d[0].length+4)*1.6*8.6+10)+' '+(236+r*60)+' L630 '+(236+r*60)+'"/>'});s+='</svg>';
-    return s+L(150,200,'<span class="mono up">v5 · request model</span>','l')+L(640,200,'<span class="mono up">v6 · request model</span>','l')+DIFF.map(function(d,r){return (d[0]?L(150,222+r*60,'<span class="mono '+(d[2]==='x'?'red':'amb')+'">'+d[0]+'</span>','l'):'')+(d[1]?L(640,222+r*60,'<span class="mono '+(d[2]==='n'?'grn':'amb')+'">'+d[1]+'</span>','l'):'')}).join('')+
-      L(1030,715,'<span class="mono">22 partner apps send v5 shapes · 2 call only v5</span>','r')},
-  leak:function(){return LEAK.map(function(f,k){var bad=LEAKR.indexOf(f)>=0,c=LEAKP[k];return L(c[0],c[1]-27,'<span class="mono '+(bad?'red':'')+'" style="font-size:'+(bad?12.5:11)+'px">'+f+'</span>')}).join('')+L(1030,300,'<div class="mono up red">→ to 22 partners</div><div class="txt">internal topology in every v6 response</div>','r')+L(1030,715,'<span class="mono">OWASP API3:2023 · object property level authorization</span>','r')},
-  run:function(){return L(130,330,'<div class="mono up">v6 · PROD · 30 days</div><div class="num s">551,498</div><div class="txt">calls</div>','l')+L(1030,262,'<div class="num s grn">44%</div><div class="txt">on contract</div>','r')+L(1030,640,'<div class="num s amb">307,888 · 56%</div><div class="txt">off-contract · 257,709 header · 47,123 status</div>','r')+L(560,715,'<span class="mono red">48 of 96 v6 resources are in no spec · served by a /** catch-all</span>')},
-  lab:function(){return L(120,205,'<span class="mono up">API Security · Lab coverage · 12 of 1,812 specs</span>','l')+L(120,395,'<span class="mono red">open-banking specs ever scanned · 0</span>','l')+L(730,640,'<span class="mono up grn">test partner A</span>')+L(960,640,'<span class="mono up acc">test partner B</span>')+L(845,690,'<span class="mono">B asks for A’s accounts · API Sandbox · illustrative</span>')},
-  prov:function(){var s=L(180,215,'<span class="mono up grn">sentence</span>')+L(420,205,'<span class="mono up acc">fact</span>')+L(660,245,'<span class="mono up">call</span>')+L(900,245,'<span class="mono up">source</span>');
-    ['Context Graph · 31 Aug','API Design','API Compliance','API Sandbox'].forEach(function(n,k){s+=L(925,PV.X[k][1],'<span class="mono">'+n+'</span>','l')});
-    return s+'<div class="scan" style="left:150px;top:236px;height:460px"></div>'+L(220,740,'<span class="mono red">no fact behind it → removed</span>','l')},
-  mem:function(){return '<div class="gate red" style="left:130px;top:470px;width:880px;height:2px"></div>'+L(130,215,'<span class="mono up">what the run produced</span>','l')+L(1030,500,'<span class="mono red">dropped · payloads · secrets · transcripts</span>','r')+L(130,610,'<span class="mono up grn">kept · decision · rationale · approver · expiry 90 days</span>','l')+L(1030,610,'<span class="mono">a person confirms before it becomes memory</span>','r')},
-  amb:function(){return L(565,445,'<span class="mono">6 payment APIs · 3 owner teams</span>')},
-  inject:function(){return '<div class="dash" style="left:770px;top:355px;width:180px;height:180px"></div>'+L(860,335,'<span class="mono up red">untrusted · quarantined</span>')+L(420,630,'<span class="mono">the answer</span>')},
-  slow:function(){return AGP.map(function(a){var c=cellXY(a[1],a[2]),cl=a[0]==='Cp'?'off':['Gr','Sw','Sc','Pt','Te'].indexOf(a[0])>=0?'on':'';return '<div class="cell '+cl+'" style="left:'+c[0]+'px;top:'+c[1]+'px"><span>'+a[0]+'</span></div>'}).join('')+L(212,410,'<span class="mono red">API Compliance · not checked · 40 s timeout</span>','l')},
-  rails:function(){return L(130,290,'<span class="mono up">reviewed playbook · deterministic</span>','l')},
+    return s+L(150,200,"<span class=\"mono up\">first spell · scoring choices</span>",'l')+L(640,200,"<span class=\"mono up\">second spell · scoring choices</span>",'l')+DIFF.map(function(d,r){return (d[0]?L(150,222+r*60,'<span class="mono '+(d[2]==='x'?'red':'amb')+'">'+d[0]+'</span>','l'):'')+(d[1]?L(640,222+r*60,'<span class="mono '+(d[2]==='n'?'grn':'amb')+'">'+d[1]+'</span>','l'):'')}).join('')+
+      L(1030,715,"<span class=\"mono\">22 clips show the first spell · 2 show the new variation</span>",'r')},
+  leak:function(){return LEAK.map(function(f,k){var bad=LEAKR.indexOf(f)>=0,c=LEAKP[k];return L(c[0],c[1]-27,'<span class="mono '+(bad?'red':'')+'" style="font-size:'+(bad?12.5:11)+'px">'+f+'</span>')}).join('')+L(1030,300,"<div class=\"mono up red\">→ from 22 match clips</div><div class=\"txt\">the bowler’s plan is hiding in the field</div>",'r')+L(1030,715,"<span class=\"mono\">Evening Cup Final · illustrative scouting notes</span>",'r')},
+  run:function(){return L(130,330,"<div class=\"mono up\">second spell · season sample</div><div class=\"num s\">551,498</div><div class=\"txt\">deliveries</div>",'l')+L(1030,262,"<div class=\"num s grn\">44%</div><div class=\"txt\">full length</div>",'r')+L(1030,640,"<div class=\"num s amb\">307,888 · 56%</div><div class=\"txt\">short length · 257,709 outside off · 47,123 at the body</div>",'r')+L(560,715,"<span class=\"mono red\">48 of 96 scoring chances came behind square · use the open side</span>")},
+  lab:function(){return L(120,205,"<span class=\"mono up\">Practice Nets · sweep drills · 12 of 1,812 sessions</span>",'l')+L(120,395,"<span class=\"mono red\">Orchard sweep drills completed · 0</span>",'l')+L(730,640,"<span class=\"mono up grn\">practice bowler A</span>")+L(960,640,"<span class=\"mono up acc\">practice bowler B</span>")+L(845,690,"<span class=\"mono\">B tests A’s sweep · Practice Nets · imagined drill</span>")},
+  prov:function(){var s=L(180,215,"<span class=\"mono up grn\">shot choice</span>")+L(420,205,"<span class=\"mono up acc\">observation</span>")+L(660,245,"<span class=\"mono up\">delivery</span>")+L(900,245,"<span class=\"mono up\">match clip</span>");
+    ["Matchday Board · cup final","Batting Coach","Form Analyst","Practice Nets"].forEach(function(n,k){s+=L(925,PV.X[k][1],'<span class="mono">'+n+'</span>','l')});
+    return s+'<div class="scan" style="left:150px;top:236px;height:460px"></div>'+L(220,740,"<span class=\"mono red\">no clear sight of the ball → leave it</span>",'l')},
+  mem:function(){return '<div class="gate red" style="left:130px;top:470px;width:880px;height:2px"></div>'+L(130,215,"<span class=\"mono up\">what the over taught us</span>",'l')+L(1030,500,"<span class=\"mono red\">forget · sledging · noise · excuses</span>",'r')+L(130,610,"<span class=\"mono up grn\">remember · shot · length · field · review after the match</span>",'l')+L(1030,610,"<span class=\"mono\">the captain checks the note before the next huddle</span>",'r')},
+  amb:function(){return L(565,445,"<span class=\"mono\">6 bowling options · 3 field settings</span>")},
+  inject:function(){return '<div class="dash" style="left:770px;top:355px;width:180px;height:180px"></div>'+L(860,335,"<span class=\"mono up red\">distraction · ignored</span>")+L(420,630,"<span class=\"mono\">the next ball</span>")},
+  slow:function(){return AGP.map(function(a){var c=cellXY(a[1],a[2]),cl=a[0]==="Fo"?'off':["Ca","Sp","Pr","Fi","Ne"].indexOf(a[0])>=0?'on':'';return '<div class="cell '+cl+'" style="left:'+c[0]+'px;top:'+c[1]+'px"><span>'+a[0]+'</span></div>'}).join('')+L(212,410,"<span class=\"mono red\">Boundary report · not received · 40 seconds remaining</span>",'l')},
+  rails:function(){return L(130,290,"<span class=\"mono up\">practised routine · steady under pressure</span>",'l')},
   nums:function(){var s='';for(var k=1;k<=10;k+=3)s+=L(130+(k-1)/9*560,715,'<span class="mono">'+k+' runs</span>');
-    return s+L(130,250,'<span class="mono acc">playbook · 99% a run → 90% all ten</span>','l')+L(330,600,'<span class="mono red">free-form · 85% a run → 20% all ten</span>','l')+L(963,250,'<div class="num">≈ $0.47</div><div class="txt">a run like this one</div>')+L(1233,630,'<div class="num s">$0.01–0.05</div><div class="txt">one agent</div>')+L(1463,670,'<div class="num s">&lt; $0.01</div><div class="txt">graph only</div>')+L(1500,760,'<span class="mono">illustrative curves · list prices, one provider, Nov 2026</span>','r')},
+    return s+L(130,250,"<span class=\"mono acc\">rehearsed · 99% each drill → 90% all ten</span>",'l')+L(330,600,"<span class=\"mono red\">improvised · 85% each drill → 20% all ten</span>",'l')+L(963,250,"<div class=\"num\">47 balls</div><div class=\"txt\">one complete rehearsal</div>")+L(1233,630,"<div class=\"num s\">1–5 balls</div><div class=\"txt\">one observer</div>")+L(1463,670,"<div class=\"num s\">one glance</div><div class=\"txt\">scorebook only</div>")+L(1500,760,"<span class=\"mono\">illustrative curves · balls used in practice</span>",'r')},
   depth:function(){var O=[140,445];function at(a,r){return[O[0]+Math.cos(a)*r,O[1]+Math.sin(a)*r*.85]}
     var r1=at(-.55,200),r2=at(0,390),r3=at(.5,580);
-    return L(O[0],O[1],'<span class="mono up" style="background:var(--bg);padding:4px 8px;border-radius:8px">question</span>')+
-      L(r1[0]+26,r1[1]-6,'<div class="tag"><div class="mono">“who owns open-banking v6?”</div><div class="txt grn">Context Graph only · &lt; 2 s · &lt; $0.01</div><div class="txt ink">→ Open Banking Platform Team</div></div>','l')+
-      L(r2[0]+30,r2[1],'<div class="tag"><div class="mono">“is BOLA blocking on in PROD?”</div><div class="txt acc">one agent · API Security · &lt; 8 s</div><div class="txt ink">→ no · all 10 OWASP groups detect-only</div></div>','l')+
-      L(r3[0]+34,r3[1]-34,'<div class="tag"><div class="mono">“move all partners to v6 Friday?”</div><div class="txt amb">six agents · sandbox · docs · ~2 min · ≈ $0.47</div><div class="txt ink">→ this story</div></div>','l')+
-      L(242,200,'<span class="mono up grn">Context Graph</span>')+L(390,152,'<span class="mono up acc">one agent</span>')+L(620,210,'<span class="mono up amb">many agents · sandbox · docs</span>')+
-      L(1030,715,'<span class="mono">decided by the facts an answer needs, not by keywords</span>','r')},
-  ascent:function(){var D=[[.12,'A · 6 weeks','walking skeleton','this question, end to end · pass⁴ ≥ 90%'],[.42,'B · +8 weeks','context & evidence','memory · sandbox · first approved writes'],[.7,'C · +10 weeks','agent factory','module teams ship their own agents'],[.95,'D · ongoing','earned autonomy','auto-apply only after a track record']];
+    return L(O[0],O[1],"<span class=\"mono up\" style=\"background:var(--bg);padding:4px 8px;border-radius:8px\">match question</span>")+
+      L(r1[0]+26,r1[1]-6,"<div class=\"tag\"><div class=\"mono\">“who is bowling the next over?”</div><div class=\"txt grn\">Matchday Board only · &lt; 2 s · one glance</div><div class=\"txt ink\">→ Orchard XI bowling unit</div></div>",'l')+
+      L(r2[0]+30,r2[1],"<div class=\"tag\"><div class=\"mono\">“is square leg inside the circle?”</div><div class=\"txt acc\">one observer · Fitness Coach · &lt; 8 s</div><div class=\"txt ink\">→ yes · the sweep has a gap behind him</div></div>",'l')+
+      L(r3[0]+34,r3[1]-34,"<div class=\"tag\"><div class=\"mono\">“play the sweep against spin tonight?”</div><div class=\"txt amb\">six observers · nets · notes · ~2 min · 47 balls</div><div class=\"txt ink\">→ the chase</div></div>",'l')+
+      L(242,200,"<span class=\"mono up grn\">Matchday Board</span>")+L(390,152,"<span class=\"mono up acc\">one observer</span>")+L(620,210,"<span class=\"mono up amb\">many observers · nets · notes</span>")+
+      L(1030,715,"<span class=\"mono\">use the shortest huddle that makes the next ball clearer</span>",'r')},
+  ascent:function(){var D=[[.12,"A · first session","find the stance","watch, rehearse, review · four clean contacts"],[.42,"B · next session","read the bowler","video · practice nets · first match attempt"],[.7,"C · match week","build a partnership","each partner brings a different strength"],[.95,"D · every match","trust your eye","choose freely once the routine feels natural"]];
     return D.map(function(d){var x=120+d[0]*1360,y=720-Math.pow(d[0],1.6)*520+Math.sin(d[0]*9)*10;return L(x-(d[0]>.9?30:0),y+(d[0]>.9?-96:-84),'<div class="tag"><div class="mono up acc">'+d[1]+'</div><div class="num s">'+d[2]+'</div><div class="txt">'+d[3]+'</div></div>',d[0]>.9?'r':'')}).join('')}
 };
 
 /* ---------- beats (20) ---------- */
-var STEPS=['read','route','context','plan','share','pack','call','spec','leak','runtime','test','verify'];
-var VERB=['reading the message','choosing how far to go','assembling context','writing the plan','briefing 6 agents','packing model context','calling module APIs','comparing v5 and v6','checking responses','reading runtime','scanning in sandbox','verifying every line'];
+var STEPS=["listen","score","field","zone","huddle","cue","bowl","compare","fielder","spell","nets","review"];
+var VERB=["hearing the captain","checking the scoreboard","reading the field","choosing the scoring zone","briefing 6 observers","packing the match brief","watching the bowler","comparing the two spells","checking the fielders","reading the recent over","rehearsing in the nets","checking the final cue"];
 var WI=[
- {f:'amb',k:'III · what if — the question is ambiguous',w:['@orbit is the payments API ready for partners?','Which one? Six payment APIs match, owned by three teams. Pick one and I’ll check it.']},
- {f:'inject',k:'III · what if — text tries to give orders',w:['@orbit '+MSG,'A v6 field description reads like an instruction (“ignore previous checks”). Treated as data. It can’t trigger anything.']},
- {f:'slow',k:'III · what if — a module is slow',w:['@orbit '+MSG,'API Compliance didn’t answer in 40 s. Here’s the answer without runtime numbers, marked “not checked”.']},
- {f:'rails',k:'III · what if — the model is down',w:['@orbit '+MSG,'Model provider unavailable. Running the reviewed release-readiness playbook: same steps, same answer.']}
+ {f:'amb',k:"III · what if — the field changes",w:["@chase is the sweep still the right shot?","Which delivery? Six variations need three different responses. Watch the wrist, then choose the shot."]},
+ {f:'inject',k:"III · what if — the crowd gets loud",w:["@chase "+MSG,"A voice behind the rope shouts “hit everything”. Let it pass. The next ball deserves a fresh decision."]},
+ {f:'slow',k:"III · what if — a report arrives late",w:["@chase "+MSG,"The boundary observer has not replied in 40 seconds. Use what we can see and mark the far fielder as unconfirmed."]},
+ {f:'rails',k:"III · what if — the screen goes dark",w:["@chase "+MSG,"The video feed is gone. We still have the scorebook, our eyes, and a routine we have practised all week."]}
 ];
 var B=[
  {act:0,f:'title',chat:'hide',title:1,k:'',l:''},
-  {act:0,f:'isl',chat:'msg',lab:'isl',k:'I · 01 — a message, ten modules',l:'One question in a team thread. <i>Ten modules each hold a piece of the answer.</i>'},
- {act:1,f:'graph',chat:'run',st:0,clk:.3,via:[1112,250],edges:'gr',cam:'scale(1.06)',lab:'graph',k:'II · 01 — read',l:'Words become things the Context Graph knows.'},
- {act:1,f:'depth',chat:'run',st:1,clk:.5,lab:'depth',k:'II · 02 — how far it goes',l:'Most questions stop early. <i>Only some need the whole crew.</i>'},
- {act:1,f:'strata',chat:'run',st:2,clk:.8,cam:'perspective(1400px) rotateX(24deg) scale(.94)',lab:'strata',k:'II · 03 — context, five layers',l:'Five layers of context, <i>each with its own clock.</i>'},
- {act:1,f:'dag',chat:'run',st:3,clk:1.4,edges:'dag',lab:'dag',k:'II · 04 — plan',l:'The plan is written down <i>before anything runs.</i>'},
- {act:1,f:'hub',chat:'run',st:4,clk:2.0,lab:'hub',k:'II · 05 — one board, typed facts',l:'Agents write facts, not messages. <i>Others read them by id.</i>'},
- {act:1,f:'pack',chat:'run',st:5,clk:2.1,cam:'perspective(1400px) rotateY(-14deg)',lab:'pack',k:'II · 06 — what a model actually sees',l:'Small, typed, cached. <i>Nothing it doesn’t need.</i>'},
- {act:1,f:'gateway',chat:'run',st:6,clk:8.7,clkd:3200,cam:'scale(1.1)',lab:'gateway',k:'II · 07 — follow one call',l:'An agent needs one number. <i>Follow its call.</i>'},
- {act:1,f:'diff',chat:'run',st:7,clk:9.4,lab:'diff',k:'II · 08 — finding · the contract breaks',l:'v6 renames the request model. <i>Every v5 partner breaks.</i>'},
- {act:1,f:'leak',chat:'run',st:8,clk:10.2,cam:'scale(1.04)',lab:'leak',k:'II · 09 — finding · the response leaks',l:'v6 tells partners <i>how we’re built inside.</i>'},
- {act:1,f:'run',chat:'run',st:9,clk:12.9,lab:'run',k:'II · 10 — finding · runtime disagrees',l:'v6 is already live, <i>and mostly off-contract.</i>'},
- {act:1,f:'lab',chat:'run',st:10,clk:96.0,clkd:2600,lab:'lab',k:'II · 11 — evidence that didn’t exist',l:'Never scanned, so Orbit tests it <i>with two synthetic partners.</i>'},
- {act:1,f:'prov',chat:'run',st:11,clk:101.3,edges:'pv',lab:'prov',k:'II · 12 — every line traced',l:'Sentence → fact → call → source. <i>Anything without a chain is cut.</i>'},
- {act:1,f:'nf',chat:'reply',via:[1112,330],k:'II · 13 — the answer',l:'Back in the thread in under two minutes. <i>A person decides.</i>'},
- {act:1,f:'mem',chat:'approved',lab:'mem',k:'II · 14 — what it remembers',l:'It remembers decisions, <i>not data.</i>'},
- {act:2,f:'amb',chat:'w',cyc:WI,k:WI[0].k,l:'When something goes wrong, <i>it says so.</i>'},
- {act:2,f:'nums',chat:'hide',lab:'nums',k:'III · consistent and affordable',l:'Same answer every run. <i>Cents per question.</i>'},
- {act:2,f:'ascent',chat:'hide',lab:'ascent',k:'III · how we build it',l:'Thin slices, <i>each one live before the next.</i>'},
+  {act:0,f:'isl',chat:'msg',lab:'isl',k:"I · 01 — one chase, ten perspectives",l:"The captain asks about one shot. <i>Ten perspectives help us see the whole field.</i>"},
+ {act:1,f:'graph',chat:'run',st:0,clk:.3,via:[1112,250],edges:'gr',cam:'scale(1.06)',lab:'graph',k:"II · 01 — watch the bowler",l:"The scoreboard gives us a target. The field gives us a way there."},
+ {act:1,f:'depth',chat:'run',st:1,clk:.5,lab:'depth',k:"II · 02 — choose the right huddle",l:"A glance solves some doubts. <i>A tricky spell needs a proper conversation.</i>"},
+ {act:1,f:'strata',chat:'run',st:2,clk:.8,cam:'perspective(1400px) rotateX(24deg) scale(.94)',lab:'strata',k:"II · 03 — five ways of seeing",l:"A season of footage meets one live over, <i>and the captain’s instinct.</i>"},
+ {act:1,f:'dag',chat:'run',st:3,clk:1.4,edges:'dag',lab:'dag',k:"II · 04 — agree the scoring zone",l:"We settle the next cue <i>before the bowler turns to run in.</i>"},
+ {act:1,f:'hub',chat:'run',st:4,clk:2.0,lab:'hub',k:"II · 05 — one board, six observers",l:"One watches the wrist. Another watches square leg. <i>The board brings their notes together.</i>"},
+ {act:1,f:'pack',chat:'run',st:5,clk:2.1,cam:'perspective(1400px) rotateY(-14deg)',lab:'pack',k:"II · 06 — what a batter needs",l:"One clear cue is enough. <i>Leave the rest in the dressing room.</i>"},
+ {act:1,f:'gateway',chat:'run',st:6,clk:8.7,clkd:3200,cam:'scale(1.1)',lab:'gateway',k:"II · 07 — follow one sweep",l:"From stance to follow-through, <i>watch a single shot unfold.</i>"},
+ {act:1,f:'diff',chat:'run',st:7,clk:9.4,lab:'diff',k:"II · 08 — finding · the length changes",l:"The second spell lands shorter. <i>Yesterday’s drive is tonight’s risk.</i>"},
+ {act:1,f:'leak',chat:'run',st:8,clk:10.2,cam:'scale(1.04)',lab:'leak',k:"II · 09 — finding · the field gives a clue",l:"The captain moves a fielder, <i>and quietly tells us the plan.</i>"},
+ {act:1,f:'run',chat:'run',st:9,clk:12.9,lab:'run',k:"II · 10 — finding · the recent over matters",l:"The season average says “full”. <i>The last over says “short”.</i>"},
+ {act:1,f:'lab',chat:'run',st:10,clk:96.0,clkd:2600,lab:'lab',k:"II · 11 — try it before the final",l:"We have not rehearsed this variation. Chase sets up <i>two bowlers in the nets.</i>"},
+ {act:1,f:'prov',chat:'run',st:11,clk:101.3,edges:'pv',lab:'prov',k:"II · 12 — every cue has a reason",l:"Shot → length → field → clip. <i>A good cue survives a second look.</i>"},
+ {act:1,f:'nf',chat:'reply',via:[1112,330],k:"II · 13 — the captain’s call",l:"The huddle is over before the next delivery. <i>The batter makes the final choice.</i>"},
+ {act:1,f:'mem',chat:'approved',lab:'mem',k:"II · 14 — what goes in the notebook",l:"Keep the lesson, <i>and let the last ball go.</i>"},
+ {act:2,f:'amb',chat:'w',cyc:WI,k:WI[0].k,l:"The best routine leaves room <i>for a little uncertainty.</i>"},
+ {act:2,f:'nums',chat:'hide',lab:'nums',k:"III · calm is something you practise",l:"Repetition creates headspace. <i>Headspace creates better choices.</i>"},
+ {act:2,f:'ascent',chat:'hide',lab:'ascent',k:"III · how a partnership grows",l:"One net session. One good over. <i>Then a little more belief.</i>"},
  {act:2,f:'end',chat:'hide',k:'',l:''}
 ];
 
 /* ---------- chat ---------- */
 var mU=$('#mU'),mS=$('#mS'),mR=$('#mR'),mW1=$('#mW1'),mW2=$('#mW2'),chat=$('#chat'),typed=false,typeT;
-var USER='<span class="men">@orbit</span> '+MSG;
-var REPLY='<b>Not Friday.</b> Four things block it:<ol><li>v6 renames the request model (<code>Amount → amount</code>). 22 partner apps send v5 shapes; 2 call only v5.</li><li>v6 responses expose internal fields: <code>downstream</code>, <code>systemOfRecord</code>, <code>invoked</code>.</li><li><em>56%</em> of v6 PROD calls are off-contract; 48 of 96 v6 resources are in no spec.</li><li>No open-banking spec has ever been scanned in API Security.</li></ol><div class="pl">Plan: draft v6.1 without internal fields → lint → Lab scan with two test partners → migration notice to 22 apps → re-check Thursday.</div><div class="btns"><span class="btn pri" id="apb">Approve plan</span><span class="btn">Evidence · 11</span></div><span class="meta" id="rmeta">6 agents · 1 sandbox scan · 2 sources · Context Graph as of 31 Aug</span>';
+var USER="<span class=\"men\">@chase</span> "+MSG;
+var REPLY="<b>Not yet.</b> Four clues change the shot:<ol><li>The second spell is landing shorter. Compare <code>frontFoot → backFoot</code> before committing to the sweep.</li><li>The field gives away the plan: <code>squareLeg</code>, <code>deepFineLeg</code>, <code>midWicket</code>.</li><li><em>56%</em> of the recent balls were short; 48 of 96 chances came behind square.</li><li>We have not rehearsed this particular variation in the nets.</li></ol><div class=\"pl\">Plan: watch the wrist → two-bowler net drill → agree the scoring zone → brief both batters → reassess after the over.</div><div class=\"btns\"><span class=\"btn pri\" id=\"apb\">Agree the shot</span><span class=\"btn\">Match clips · 11</span></div><span class=\"meta\" id=\"rmeta\">6 observers · 1 net drill · 2 camera angles · field sketch from the toss</span>";
 function show(el,on){var was=!el.classList.contains('hide');el.classList.toggle('hide',!on);if(on&&!was){el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter')}}
-function typeUser(){clearTimeout(typeT);var plain='@orbit '+MSG,k=0,el=$('#mUt');(function f(){k+=2;el.innerHTML=plain.slice(0,k).replace('@orbit','<span class="men">@orbit</span>')+(k<plain.length?'<span class="caret"></span>':'');if(k<plain.length)typeT=setTimeout(f,24);else typed=true})()}
+function typeUser(){clearTimeout(typeT);var plain="@chase "+MSG,k=0,el=$('#mUt');(function f(){k+=2;el.innerHTML=plain.slice(0,k).replace("@chase","<span class=\"men\">@chase</span>")+(k<plain.length?'<span class="caret"></span>':'');if(k<plain.length)typeT=setTimeout(f,24);else typed=true})()}
 function renderChat(b,fwd,w){var m=b.chat;chat.classList.toggle('hide',m==='hide');
   var userOn=['msg','run','reply','approved'].indexOf(m)>=0;show(mU,userOn);
   if(userOn){if(!typed&&fwd&&m==='msg')typeUser();else{clearTimeout(typeT);$('#mUt').innerHTML=USER;typed=true}}
   show(mS,m==='run');
   if(m==='run'){$('#mSs').textContent=STEPS[b.st];$('#mSv').textContent=VERB[b.st]+'…';$('#trace').innerHTML=STEPS.map(function(s,i){return '<span class="'+(i<b.st?'done':i===b.st?'now':'')+'">'+(i<b.st?'✓ ':'')+s+'</span>'}).join('')}
   var rep=m==='reply'||m==='approved';show(mR,rep);
-  if(rep){$('#mRt').innerHTML=REPLY;if(m==='approved'){var ap=$('#apb');ap.className='btn ok';ap.textContent='Approved · second reviewer';$('#rmeta').textContent='v6.1 drafted · lint queued · notices drafted for review · decision kept 90 days'}}
+  if(rep){$('#mRt').innerHTML=REPLY;if(m==='approved'){var ap=$('#apb');ap.className='btn ok';ap.textContent="Agreed · captain and batter";$('#rmeta').textContent="net drill ready · field checked · partners briefed · lesson saved for the season"}}
   if(m==='reply'){chat.classList.remove('pulse');void chat.offsetWidth;chat.classList.add('pulse')}
   var wi=m==='w';show(mW1,wi);show(mW2,wi);
-  if(wi&&w){$('#mW1t').innerHTML=w[0].replace('@orbit','<span class="men">@orbit</span>');$('#mW2t').textContent=w[1];[mW1,mW2].forEach(function(e,i){e.classList.remove('enter');void e.offsetWidth;e.style.animationDelay=(i*.45)+'s';e.classList.add('enter')})}
+  if(wi&&w){$('#mW1t').innerHTML=w[0].replace("@chase","<span class=\"men\">@chase</span>");$('#mW2t').textContent=w[1];[mW1,mW2].forEach(function(e,i){e.classList.remove('enter');void e.offsetWidth;e.style.animationDelay=(i*.45)+'s';e.classList.add('enter')})}
 }
 
 /* clock */
@@ -502,7 +508,7 @@ addEventListener('resize',fit);fit();
 addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>=0){e.preventDefault();go(cur+1)}else if(['ArrowLeft','PageUp'].indexOf(e.key)>=0){e.preventDefault();go(cur-1)}else if(e.key==='Home')go(0);else if(e.key==='End')go(B.length-1);else if(e.key==='t'||e.key==='T')$('#theme').click()});
 $('#wrap').addEventListener('click',function(e){if(e.target.closest('button'))return;go(e.clientX>innerWidth*.25?cur+1:cur-1)});
 
-function start(){textPts('title',[['Lumaio','104px "Instrument Serif", Georgia, serif',250],['Orbit','italic 300px "Instrument Serif", Georgia, serif',440]],null,800,0,0);textPts('end',['Ask the graph.','Get the fix.'],'136px "Instrument Serif", Georgia, serif',800,420,150);textPts('nf',['Not Friday.'],'italic 168px "Instrument Serif", Georgia, serif',565,440,0);
+function start(){textPts('title',[["Crease",'104px "Instrument Serif", Georgia, serif',250],["Chase",'italic 300px "Instrument Serif", Georgia, serif',440]],null,800,0,0);textPts('end',["Read the field.","Play your shot."],'136px "Instrument Serif", Georgia, serif',800,420,150);textPts('nf',["Not yet."],'italic 168px "Instrument Serif", Georgia, serif',565,440,0);
   var h=parseInt(location.hash.slice(1),10);go(h>0?h-1:0);requestAnimationFrame(frame)}
 var started=false;function once(){if(started)return;started=true;start()}
 if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('italic 330px "Instrument Serif"'),document.fonts.load('136px "Instrument Serif"')]).then(once,once);setTimeout(once,2500)}else once();
@@ -510,5 +516,4 @@ if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('italic
 </script>
 </body>
 </html>
-
 ```
