@@ -5,7 +5,7 @@ Complete, reusable prompts for three interactive HTML presentations. The origina
 | Presentation | Complete prompt | Format |
 | --- | --- | --- |
 | The Chase | [the-chase.md](the-chase.md) | 20 particle-story beats, a dressing-room conversation and a cricket decision |
-| Behind the Frame | [behind-the-frame.md](behind-the-frame.md) | 13 cinematic frames, a living film notebook and a short film within the presentation |
+| Behind the Frame | [behind-the-frame.md](behind-the-frame.md) | 12 cinematic frames, a living film notebook and a short film within the presentation |
 | The Weekend Premiere | [the-weekend-premiere.md](the-weekend-premiere.md) | Six live-writing pages, cinema-club mockups and presenter controls |
 
 ## Reuse a presentation
