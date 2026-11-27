@@ -969,7 +969,7 @@ const notes = [
                     ["Find a seat and settle in", "Both routes finish in the same room. The station dots represent small moments of welcome, not a technical handover."],
                 ],
                 [
-                    ['First 3 months', "Guest, Regular and Patron are imagined ways to belong. They express different levels of participation, with the same welcome for everyone."],
+                    ["First 3 weekends", "Guest, Regular and Patron are imagined ways to belong. They express different levels of participation, with the same welcome for everyone."],
                     ['Months 3–6', "The radar chart represents small moments across an evening: discovery, atmosphere, screenings, community, care and conversation."],
                     ["Share the feeling", "Switch through the original tabs at the original pace. Let each frame add a practical detail to the imagined club."],
                     ["Listen to the room", "Hosts set the mood with a welcome, a poster, a comfortable layout, and a few notes about the film. Guests see the invitation rather than the preparation."],
