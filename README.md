@@ -1,4 +1,4 @@
-# The Presentation Room — recipes
+# The Presentation Room - recipes
 
 Complete, reusable prompts for three interactive HTML presentations. The original frames, visual themes, typography, diagrams, choreography and controls are preserved, with entirely fictional stories about cricket, filmmaking and a neighbourhood cinema club.
 
@@ -19,4 +19,4 @@ The gallery lives at `/my-ideas` in [my portfolio](https://github.com/shashilsra
 
 Every team, film, venue, event, membership and figure is an illustrative example. The recipes contain neutral assets and no real work scenarios. Where the preview embeds a large Inter font binary, the recipe uses the same Inter family through a web-font reference to keep it practical to paste into an LLM.
 
-MIT licensed — bring your own story and keep the craft.
+MIT licensed - bring your own story and keep the craft.
