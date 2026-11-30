@@ -1,12 +1,14 @@
 # The Presentation Room - recipes
 
-Complete, reusable prompts for three interactive HTML presentations. The original frames, visual themes, typography, diagrams, choreography and controls are preserved, with entirely fictional stories about cricket, filmmaking and a neighbourhood cinema club.
+Complete, reusable prompts for three interactive HTML presentations. The retained original frames, visual themes, typography, diagrams, choreography and controls are preserved, with entirely fictional stories about cricket, filmmaking and a neighbourhood cinema club.
 
 | Presentation | Complete prompt | Format |
 | --- | --- | --- |
-| The Chase | [the-chase.md](the-chase.md) | 20 particle-story beats, a dressing-room conversation and a cricket decision |
-| Behind the Frame | [behind-the-frame.md](behind-the-frame.md) | 12 cinematic frames, a living film notebook and a short film within the presentation |
-| The Weekend Premiere | [the-weekend-premiere.md](the-weekend-premiere.md) | Six live-writing pages, cinema-club mockups and presenter controls |
+| The Chase | [the-chase.md](the-chase.md) | 17 particle-story beats, pre-match scouting and a six-ball rehearsal |
+| Behind the Frame | [behind-the-frame.md](behind-the-frame.md) | 5 cinematic slides centred on one continuous Film → Sequence → Scene → Shot → Detail zoom |
+| The Weekend Premiere | [the-weekend-premiere.md](the-weekend-premiere.md) | 5 live-writing pages, cinema-club mockups and a final invitation |
+
+Behind the Frame includes the continuous camera interpolation, 3,400 ms depth moves, direct depth controls and a magnification readout. Its gallery action opens the zoom on slide 2. The other frames supply a brief film setup, craft choices and payoff. Removed slides are excluded from each recipe.
 
 ## Reuse a presentation
 
